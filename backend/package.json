@@ -11,14 +11,14 @@
     "cdk": "cdk"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.277.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1"
   },
   "devDependencies": {
-    "@aws-sdk/client-cognito-identity-provider": "^3.1173.0",
-    "@aws-sdk/client-dynamodb": "^3.1173.0",
-    "@aws-sdk/client-ssm": "^3.1173.0",
-    "@aws-sdk/lib-dynamodb": "^3.1173.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1175.0",
+    "@aws-sdk/client-dynamodb": "^3.1175.0",
+    "@aws-sdk/client-ssm": "^3.1175.0",
+    "@aws-sdk/lib-dynamodb": "^3.1175.0",
     "@swc/core": "^1.16.22",
     "@types/node": "^26.6.6",
     "aws-cdk": "2.1147.0",
