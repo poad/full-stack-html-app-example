@@ -240,7 +240,7 @@ export class BackendStack extends cdk.Stack {
       architecture: lambda.Architecture.ARM_64,
       runtime: lambda.Runtime.NODEJS_26_X,
       bundling: {
-        target: 'node24',
+        target: 'node26',
         externalModules: ['@aws-sdk/*'],
         forceDockerBundling: false,
         format: lambdaNodejs.OutputFormat.ESM,
