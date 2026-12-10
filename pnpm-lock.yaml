@@ -234,8 +234,8 @@ importers:
         specifier: ^1.96.0
         version: 1.96.0(oxlint-tsgolint@7.0.2009)
       oxlint-plugin-awscdk:
-        specifier: ^1.0.4
-        version: 1.0.4(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
+        specifier: ^1.0.5
+        version: 1.0.5(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -274,8 +274,8 @@ importers:
         specifier: ^1.96.0
         version: 1.96.0(oxlint-tsgolint@7.0.2009)
       oxlint-plugin-awscdk:
-        specifier: ^1.0.4
-        version: 1.0.4(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
+        specifier: ^1.0.5
+        version: 1.0.5(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -297,7 +297,7 @@ importers:
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
-        version: 0.9.12(@typescript/typescript6@6.0.2)(prettier@3.10.1)
+        version: 0.9.12(@typescript/typescript6@6.0.2)(prettier@3.10.2)
       '@astrojs/compiler-rs':
         specifier: ^0.5.3
         version: 0.5.3
@@ -637,60 +637,60 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@corsa-bind/napi-darwin-arm64@1.14.2':
-    resolution: {integrity: sha512-XEqs6wXGxPKkDj3Y7fSl2N0nH1SUCUFadViCrqXxGSFNS5uO13EqjgmfQTRGLQZBD/hdeEEVfc3yFS71SfzGTA==}
+  '@corsa-bind/napi-darwin-arm64@1.15.0':
+    resolution: {integrity: sha512-9jBCgDndoDTpvHNTApcFRZqr7EoN3zoiAZsiHE9wOfeJox3i93KedEtVrm4Ppd6zwqHVAwoSYOvDGaRu4XnveQ==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [arm64]
     os: [darwin]
 
-  '@corsa-bind/napi-darwin-x64@1.14.2':
-    resolution: {integrity: sha512-A0Jeof0hsCIKbk1ItyGil7WMSNZcryarOiQQBDtg/S0z/CXpiTB2gbdO7TsPGE4gZrXHp79cCFhtmGhq3MaSaw==}
+  '@corsa-bind/napi-darwin-x64@1.15.0':
+    resolution: {integrity: sha512-2PaB+qu+/VirPzxCmCo2XHGjmjYRFVhiGMWmQuVGhevt6qsOP5ORmW6z9JGxUHZD9XllM487MlvXp96Z0kgHpg==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [x64]
     os: [darwin]
 
-  '@corsa-bind/napi-linux-arm64-gnu@1.14.2':
-    resolution: {integrity: sha512-1zf5kWdOjQ53xVPhmkZ6PwJp7MhcpjYWRvVxaFcslpHODTb7a+j/MWDFNFhNHzOrVWm5RLgbKUBqaemEUgvaAw==}
+  '@corsa-bind/napi-linux-arm64-gnu@1.15.0':
+    resolution: {integrity: sha512-/AyHHsHNCkwzCF3BG9Cvy9Tf2Xi43bohbmBCun/PZ0EA+5o5PuybmodjX7ZuxwEw5QkRwQsDizdwFnwezE+p8g==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@corsa-bind/napi-linux-arm64-musl@1.14.2':
-    resolution: {integrity: sha512-EYmL+Vjr2Ors12uae4DUKR/WW8HtPULbZgn3RdsDFQMUgcd/FL5Ue6aioXr7eFjwbk3Nh5U8S7m8b1XxkP9I6Q==}
+  '@corsa-bind/napi-linux-arm64-musl@1.15.0':
+    resolution: {integrity: sha512-riflIVqurB+0gr49gwu4bPsjSdHcE9eQPKiJXSfvhDNnc8XMoudBjpgBU1SGyeC/nQ3GxIOYAosntmz2uStLbg==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@corsa-bind/napi-linux-x64-gnu@1.14.2':
-    resolution: {integrity: sha512-HdsoZNHOczLfYHwz5JgtVSG4m8qgFdhl8xM3S2swLzfyaU8XIvzbHBUYWtiARSSgMKlBrg/JWIjmU8Nt2RwxIA==}
+  '@corsa-bind/napi-linux-x64-gnu@1.15.0':
+    resolution: {integrity: sha512-mJS6+ZRk6GdEXlnaFywWZuSfVj9VSJIXME89lRj4JnvL/e26d9iFOehs7H0fbYsBGi2GfN0r3SPubq6HBjOHog==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@corsa-bind/napi-linux-x64-musl@1.14.2':
-    resolution: {integrity: sha512-MVvcAdrfEIR5dXdBgaQZ/3mTzG6tCKD5U0DY59sT41pZao/QZ8cCe/T6aiQJQ7J5US2Bg0rUF8cuDEq8O2nhBA==}
+  '@corsa-bind/napi-linux-x64-musl@1.15.0':
+    resolution: {integrity: sha512-2zRl8NCSh18aIURRJP1vDgpcelgbGtak8MXsWnpc/kXoJejt/iUcKVP8TWQtJxl+oyXGpAYrSVoAPZpielGISA==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@corsa-bind/napi-win32-arm64-msvc@1.14.2':
-    resolution: {integrity: sha512-uw1bG+GapYVoejTYCxhNTz1eEU9ZRaCD9Ye2OTMkboFd+vru9q7jHEW5iR7ODwfYp63gdn9ht8jHUCbQ5fWWLw==}
+  '@corsa-bind/napi-win32-arm64-msvc@1.15.0':
+    resolution: {integrity: sha512-GAaxDZRYvmViD7hZRtJoOAmnPHE2CMQ9b5TMyOJ+B2pAqSnITE30DjrynUglDlyRh7rWAwZcDTlDrEXaXHSPCw==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [arm64]
     os: [win32]
 
-  '@corsa-bind/napi-win32-x64-msvc@1.14.2':
-    resolution: {integrity: sha512-7oLkQhd+/bt7rH7odO7ZohuqFuHhzZnV29tOsq8K5b8VS8HcW48yiMOeFmBorkH5pfU44xUU9JM2TLwUhpSHJA==}
+  '@corsa-bind/napi-win32-x64-msvc@1.15.0':
+    resolution: {integrity: sha512-oi2NgiRVDtBh+RxkX+iC2qoJ+aG417uOZZfLXaeEOENj6sHoDViarO2ID/gUgxDv/X3AN9LuR+Iwm6wtETXncA==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     cpu: [x64]
     os: [win32]
 
-  '@corsa-bind/napi@1.14.2':
-    resolution: {integrity: sha512-m9crzAXtUATqS4yXdElIr3XrcmubbqI7P2hRmfKCmfg25Zf1hAxcX3FnmMMI0/I16XZWVvMd9t1M4rgDjDpVWw==}
+  '@corsa-bind/napi@1.15.0':
+    resolution: {integrity: sha512-m/0HO/kpF/HnBQC4JayOBl19/SUbNQdpHvrEVoaXzC0JBZWvLNQWyS1mikGFriXn/N5WHaAvC0WE+xDuxl3E6Q==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
 
   '@emmetio/abbreviation@2.3.3':
@@ -1959,8 +1959,8 @@ packages:
     resolution: {integrity: sha512-SL0cVuEdETEp7pN0FuZb01toc3vnODEfVUCooxG1SJN0yIirh7JMb9X9bvfCFf0vzzbT68RdbKDHYTiWy7a7iw==}
     engines: {node: '>=22'}
 
-  corsa-oxlint@1.14.2:
-    resolution: {integrity: sha512-h+w6yIIxJUg/j/8yKazfzH7lJ1uFDVL8bXK3lMl3tGZ++IXAxgWzz7ILQdrPSDXl6KDaGIoSG8kxLdBzGR3/Dg==}
+  corsa-oxlint@1.15.0:
+    resolution: {integrity: sha512-1uaw6aK7lDOSN38mbr8KOaG1h8ZUSkY2C2JrNxoXbrW/dYj8ARB87tmtjtVca0rvWY+3rjozzn3i5ZPWHndDlQ==}
     engines: {bun: '>=1.2', deno: '>=2.0', node: '>=22'}
     peerDependencies:
       '@oxlint/plugins': ^1.69.0
@@ -2483,8 +2483,8 @@ packages:
       vite-plus:
         optional: true
 
-  oxlint-plugin-awscdk@1.0.4:
-    resolution: {integrity: sha512-CgaYRD+1ABDPo4fnQPkfekH8Dh+u1+bT1Nj2BQHFyfvBPlxyWxQuFm0AEyBechfj5tcrU1uuuvwDs3w/RvoeGw==}
+  oxlint-plugin-awscdk@1.0.5:
+    resolution: {integrity: sha512-J/vKWQfAEZ8uPDAIXBAkPnu4B0Jy3/zgGNvkf7ZWulU93rJMJCj6iUHEX8kajlFWPVw3lUXY26YcQaoaxPBsbQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       oxlint: ^1.69.0
@@ -2538,8 +2538,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3075,9 +3075,9 @@ snapshots:
       '@emnapi/runtime': 1.11.3
       '@napi-rs/wasm-runtime': 1.2.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
 
-  '@astrojs/check@0.9.12(@typescript/typescript6@6.0.2)(prettier@3.10.1)':
+  '@astrojs/check@0.9.12(@typescript/typescript6@6.0.2)(prettier@3.10.2)':
     dependencies:
-      '@astrojs/language-server': 2.17.3(@typescript/typescript6@6.0.2)(prettier@3.10.1)
+      '@astrojs/language-server': 2.17.3(@typescript/typescript6@6.0.2)(prettier@3.10.2)
       chokidar: 6.0.0
       kleur: 4.1.5
       typescript: '@typescript/typescript6@6.0.2'
@@ -3148,7 +3148,7 @@ snapshots:
       unified: 11.0.5
       yaml: 2.9.1
 
-  '@astrojs/language-server@2.17.3(@typescript/typescript6@6.0.2)(prettier@3.10.1)':
+  '@astrojs/language-server@2.17.3(@typescript/typescript6@6.0.2)(prettier@3.10.2)':
     dependencies:
       '@astrojs/astro2tsx': 0.1.5
       '@astrojs/yaml2ts': 0.2.4
@@ -3161,14 +3161,14 @@ snapshots:
       volar-service-css: 0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))
       volar-service-emmet: 0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))
       volar-service-html: 0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))
-      volar-service-prettier: 0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))(prettier@3.10.1)
+      volar-service-prettier: 0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))(prettier@3.10.2)
       volar-service-typescript: 0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))
       volar-service-typescript-twoslash-queries: 0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))
       volar-service-yaml: 0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))
       vscode-html-languageservice: 5.6.2
       vscode-uri: 3.2.0
     optionalDependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
     transitivePeerDependencies:
       - typescript
 
@@ -3488,40 +3488,40 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.1
 
-  '@corsa-bind/napi-darwin-arm64@1.14.2':
+  '@corsa-bind/napi-darwin-arm64@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-darwin-x64@1.14.2':
+  '@corsa-bind/napi-darwin-x64@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-linux-arm64-gnu@1.14.2':
+  '@corsa-bind/napi-linux-arm64-gnu@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-linux-arm64-musl@1.14.2':
+  '@corsa-bind/napi-linux-arm64-musl@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-linux-x64-gnu@1.14.2':
+  '@corsa-bind/napi-linux-x64-gnu@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-linux-x64-musl@1.14.2':
+  '@corsa-bind/napi-linux-x64-musl@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-win32-arm64-msvc@1.14.2':
+  '@corsa-bind/napi-win32-arm64-msvc@1.15.0':
     optional: true
 
-  '@corsa-bind/napi-win32-x64-msvc@1.14.2':
+  '@corsa-bind/napi-win32-x64-msvc@1.15.0':
     optional: true
 
-  '@corsa-bind/napi@1.14.2':
+  '@corsa-bind/napi@1.15.0':
     optionalDependencies:
-      '@corsa-bind/napi-darwin-arm64': 1.14.2
-      '@corsa-bind/napi-darwin-x64': 1.14.2
-      '@corsa-bind/napi-linux-arm64-gnu': 1.14.2
-      '@corsa-bind/napi-linux-arm64-musl': 1.14.2
-      '@corsa-bind/napi-linux-x64-gnu': 1.14.2
-      '@corsa-bind/napi-linux-x64-musl': 1.14.2
-      '@corsa-bind/napi-win32-arm64-msvc': 1.14.2
-      '@corsa-bind/napi-win32-x64-msvc': 1.14.2
+      '@corsa-bind/napi-darwin-arm64': 1.15.0
+      '@corsa-bind/napi-darwin-x64': 1.15.0
+      '@corsa-bind/napi-linux-arm64-gnu': 1.15.0
+      '@corsa-bind/napi-linux-arm64-musl': 1.15.0
+      '@corsa-bind/napi-linux-x64-gnu': 1.15.0
+      '@corsa-bind/napi-linux-x64-musl': 1.15.0
+      '@corsa-bind/napi-win32-arm64-msvc': 1.15.0
+      '@corsa-bind/napi-win32-x64-msvc': 1.15.0
 
   '@emmetio/abbreviation@2.3.3':
     dependencies:
@@ -4453,9 +4453,9 @@ snapshots:
 
   cookie@2.0.2: {}
 
-  corsa-oxlint@1.14.2(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)):
+  corsa-oxlint@1.15.0(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)):
     dependencies:
-      '@corsa-bind/napi': 1.14.2
+      '@corsa-bind/napi': 1.15.0
       '@oxlint/plugins': 1.96.0
       oxlint: 1.96.0(oxlint-tsgolint@7.0.2009)
 
@@ -4838,9 +4838,9 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.81.0
       '@oxfmt/binding-win32-x64-msvc': 0.81.0
 
-  oxlint-plugin-awscdk@1.0.4(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)):
+  oxlint-plugin-awscdk@1.0.5(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009)):
     dependencies:
-      corsa-oxlint: 1.14.2(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
+      corsa-oxlint: 1.15.0(@oxlint/plugins@1.96.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
       oxlint: 1.96.0(oxlint-tsgolint@7.0.2009)
       oxlint-tsgolint: 7.0.2009
       typescript: 7.0.2
@@ -4903,7 +4903,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   prismjs@1.30.0: {}
 
@@ -5267,12 +5267,12 @@ snapshots:
     optionalDependencies:
       '@volar/language-service': 2.4.31(@typescript/typescript6@6.0.2)
 
-  volar-service-prettier@0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))(prettier@3.10.1):
+  volar-service-prettier@0.0.71(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2))(prettier@3.10.2):
     dependencies:
       vscode-uri: 3.2.0
     optionalDependencies:
       '@volar/language-service': 2.4.31(@typescript/typescript6@6.0.2)
-      prettier: 3.10.1
+      prettier: 3.10.2
 
   volar-service-typescript-twoslash-queries@0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.31(@typescript/typescript6@6.0.2)):
     dependencies:
@@ -5368,7 +5368,7 @@ snapshots:
       ajv: 8.20.0
       ajv-draft-04: 1.0.0(ajv@8.20.0)
       ajv-i18n: 4.2.0(ajv@8.20.0)
-      prettier: 3.10.1
+      prettier: 3.10.2
       request-light: 0.5.8
       vscode-json-languageservice: 4.1.8
       vscode-languageserver: 9.0.1
