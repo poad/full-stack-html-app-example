@@ -3,7 +3,7 @@
 ## 構成 (pnpm モノレポ)
 
 ```plaintext
-backend/   - AWS CDK + Lambda (BFF, Node.js 22, Cognito + DynamoDB)
+backend/   - AWS CDK + Lambda (BFF, Node.js 24+, Cognito + DynamoDB)
 frontend/  - Astro 静的サイト (output: 'static')
 deploy-role- CDK ブートストラップ用 IAM ロール
 ```
@@ -12,7 +12,7 @@ deploy-role- CDK ブートストラップ用 IAM ロール
 
 ## 必須環境
 
-- パッケージマネージャ: **pnpm@12.17.0** (`devEngines` で指定、未インストール時は自動ダウンロード)
+- パッケージマネージャ: **<pnpm@12.x>** (`devEngines` で指定、未インストール時は自動ダウンロード)
 - Node.js: **^26.13.0**
 - TypeScript: **~7.0.2** (backend/frontend ともにこのバージョン)
 - フォーマッタ/リンタ: **oxfmt / oxlint** (prettier / eslint ではない)
