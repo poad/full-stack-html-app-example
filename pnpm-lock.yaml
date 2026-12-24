@@ -205,17 +205,17 @@ importers:
         version: 10.8.1
     devDependencies:
       '@aws-sdk/client-cognito-identity-provider':
-        specifier: ^3.1191.0
-        version: 3.1191.0
+        specifier: ^3.1192.0
+        version: 3.1192.0
       '@aws-sdk/client-dynamodb':
-        specifier: ^3.1191.0
-        version: 3.1191.0
+        specifier: ^3.1192.0
+        version: 3.1192.0
       '@aws-sdk/client-ssm':
-        specifier: ^3.1191.0
-        version: 3.1191.0
+        specifier: ^3.1192.0
+        version: 3.1192.0
       '@aws-sdk/lib-dynamodb':
-        specifier: ^3.1191.0
-        version: 3.1191.0(@aws-sdk/client-dynamodb@3.1191.0)
+        specifier: ^3.1192.0
+        version: 3.1192.0(@aws-sdk/client-dynamodb@3.1192.0)
       '@swc/core':
         specifier: ^1.16.31
         version: 1.16.31
@@ -454,93 +454,93 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-sdk/client-cognito-identity-provider@3.1191.0':
-    resolution: {integrity: sha512-XF1czMNps0L16lOyKr+dQabIK7T40/kKufnTJ79Loj2F3HV55Icv9pjbtQeV4tnkaHJ/r8jo0jCaC3h6JI/FaQ==}
+  '@aws-sdk/client-cognito-identity-provider@3.1192.0':
+    resolution: {integrity: sha512-/GWhdr+IGuFXSqFMSRVRgOw+m2NmvdZ514avXkbzYKUwcO37CHjSPvZoAvboO0a1xIwxHaMuDt3UdRbsoDxPEw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-dynamodb@3.1191.0':
-    resolution: {integrity: sha512-jeA+Y6Q7bnsg0a5oX0EIWoP/m9Q4MgYbFlnN8ODjzi+IJ2zSmyh6JEhI15NzqPKTurxOg2pvHZqjYNVoog8/Kw==}
+  '@aws-sdk/client-dynamodb@3.1192.0':
+    resolution: {integrity: sha512-qcyOuWHULl/t1u0ekLQWNYQBGnx/Fe2na7/wyrI6BlXV9RWF8690CF5SQTbUtj18gPoiJrmCsOQhEAMBjywOFQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-ssm@3.1191.0':
-    resolution: {integrity: sha512-8Q3BNXvFLMRGqHdrDFr0hlCEKHbq3cPgDOPhgrctMNhTh28dHlVwMu3wq3FmTM5Ch6QQ3ueVpxjuFKtnW3q76A==}
+  '@aws-sdk/client-ssm@3.1192.0':
+    resolution: {integrity: sha512-uIUnun0EgcrWulwC5y6YbQlGgAtm2MITo0Vu1/Cswb4yy3YOfJpbfHEO9d/iw2c/FpJR6CnQUyWL77c+vLyWJw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/core@3.982.0':
-    resolution: {integrity: sha512-Y6n7BaJCmWFsu/4iREXFi4mfoBWzSB2l0+pmRprY2zAaVggTFkBK8xAby96QEEetl8CKG5EJH0MaDd6Q8h+jAA==}
+  '@aws-sdk/core@3.982.1':
+    resolution: {integrity: sha512-VRErlFIYMZwANdDCKQFfcanyxkBvHU4D0j5A9OpZdki6+vt/7GeO0hSiOT2uWAWwBEckx2s+dFNuYXwXkCw2+A==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-env@3.972.89':
-    resolution: {integrity: sha512-SuZMDlhj+DXnDDPQ2L0O7AB9nI27jN1/Fc3kidX9M73Zkusddmxh9GB/PwFwWlpKtqUBaK5vxPBZPIrIen8oZQ==}
+  '@aws-sdk/credential-provider-env@3.972.90':
+    resolution: {integrity: sha512-0BLXbJUQU/qSJYb5fOiP2LaQyc0yZF7b7Si080EOHGpyoYPS3KmDJAUOaco2wEi+YyLSlDF0FCad7yHo/3xPog==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-http@3.973.0':
-    resolution: {integrity: sha512-tniFEaTxv+o2jUyh4D0EVm+wV9XhuRS/v0HFHQNZ7PQqBTyH0kIXuArOnCaBXHRcUdHfAMvjKtHy2v3Z3hdQKA==}
+  '@aws-sdk/credential-provider-http@3.973.1':
+    resolution: {integrity: sha512-nEfpKier+RL+pmm9DOdskTOFpxc8LAuchUltKl/hMA2Aam+CUzDRuMimG0EKXXsQWogZXNQocg+4ShreJuXINw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-ini@3.974.0':
-    resolution: {integrity: sha512-4P4jBYD2eAhcmfA2Bv0JBxIvYb/EKas2GmSKtli5M7+a7AapJ0mDzJEYJjXYiEqRoc57yDPD2xXrHEMcpLWa5w==}
+  '@aws-sdk/credential-provider-ini@3.974.1':
+    resolution: {integrity: sha512-CYXVvMO3TlexmsbVgel5kjzTNa3nWSm+F0gh3blLsqiontUMsth1gu3+YP24f59dwHDF0W9aSVR28TnsANBZtA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-login@3.973.0':
-    resolution: {integrity: sha512-yl0ydE4Sl2cyTLbqoCUatnzGVroymbRvhKuDQI+tbsM071uOtb9HoDF/eabC3RDHjuYWU82PiwVl51G6ZCXx8g==}
+  '@aws-sdk/credential-provider-login@3.973.1':
+    resolution: {integrity: sha512-xSFwheGCy2azC0WNhORaSNvqjhkB28Mi9gVFZ0tu+JYYP3pHoLRe/oVedQoJLFwotTb8La6WR3WtggmtlQURNg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-node@3.973.0':
-    resolution: {integrity: sha512-r9ndvHeKt0HnRgEyJgYC0zm4d0jbLepCra6hn7mkqTzgTrOUJdNWa84KQwn9F0/Yy+COIkpZYoJo/ZTZ5QiVdQ==}
+  '@aws-sdk/credential-provider-node@3.973.1':
+    resolution: {integrity: sha512-Brxm87hBBkHtQLGUTMUBDKJ9ZigEjmptgpGu4cP3udCyVZsZ7Iaoyi8EGx2aIrlb8ZD3jfZaTZGta1Kl+ICpOw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-process@3.972.89':
-    resolution: {integrity: sha512-bes7KBsWIsCe16nWCgPQpUkdAVQQZDtAFoL0egWt7i+Ofw2N6p6hRByk18ILyi1UiBxWRz8J3RxHbwLrKDRY5g==}
+  '@aws-sdk/credential-provider-process@3.972.90':
+    resolution: {integrity: sha512-iXDmEuEVHOQPb7m9gIs/v4vH7XhU/VsF1ZyTXTBbvTi5MzJ/i/8T+7xBh8r9940dlsdsqGeG87DkvOHjbTOg+A==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-sso@3.974.0':
-    resolution: {integrity: sha512-qqLRmxmDs8mpF+wuQc3vTsoFNib5hZVBOf7u6qwm/3jT+VovOeC6wNF/+x+HhwN3azGwNqjwsQEvyIi8Xp+XDg==}
+  '@aws-sdk/credential-provider-sso@3.974.1':
+    resolution: {integrity: sha512-bti677h87Yw4I2QUcHf4rD7MKLV3sPx2XkGbYNU0cxN0gbrqDoyGYJHih9vAoBnyUiEnm7pMhhh/71lRKoVJ4Q==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-web-identity@3.973.0':
-    resolution: {integrity: sha512-wMvbYSHIyQvLtcS9Dx55lymsozuVpk9kuePufEGwrqYN0uTCwDS6BcHVRhQ4+QAi8CsfFI2sDCxeXHYqSn1NoA==}
+  '@aws-sdk/credential-provider-web-identity@3.973.1':
+    resolution: {integrity: sha512-Y2SEOibYCSgwteLE6vAZFF/wQR0RU3xRoeQcY7i5oA2A2NzK4h0V00t3v88nlO1R/SERvoCDLwhwfSNrKOemDQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/dynamodb-codec@3.973.65':
-    resolution: {integrity: sha512-AXiHbji1NbcZEhc6hoYB3bK8CJDfvpcwku8REHsDuAX5PM+tctnLf8XDeUV7+MCaIidw/cm8mBQRWgmXydYjfg==}
+  '@aws-sdk/dynamodb-codec@3.973.66':
+    resolution: {integrity: sha512-FdMLACICKqpN7xJWsIPlhyRuueAYw4YSKOsy0akM4MunB+I47zZJycxuUJMEPZlJV51Q3dx7lEOBxWscWjBw6Q==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/endpoint-cache@3.972.11':
     resolution: {integrity: sha512-8q1ICxcDjHId3bBryuu/j+1L9y5/3uQnwzLDt5j2ElcjZSoWmFtymdJy7OjLrluSMe0Z4mq5bcH4fxBXvlEHfw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/lib-dynamodb@3.1191.0':
-    resolution: {integrity: sha512-Qs5hVg5jfbspoDpgdoSa6PncZnrVSONb2i5L6rVagOfKPQ1x2BlOiY6CREfE6nGBBztnLMDAnAMxtSHMt1hJcA==}
+  '@aws-sdk/lib-dynamodb@3.1192.0':
+    resolution: {integrity: sha512-iecSpyoeSps/3p7hUPX/IplaJclsockMQs9j4b9mLJNxW2JOkWxUo551BA9uyfZ2TaLBRf5XL43Xjg/ecb0nYA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
-      '@aws-sdk/client-dynamodb': ^3.1191.0
+      '@aws-sdk/client-dynamodb': ^3.1192.0
 
-  '@aws-sdk/middleware-endpoint-discovery@3.972.41':
-    resolution: {integrity: sha512-gAeM7sL4ugwLvZ57WDrZZLY7abW9aNZ8eUt7s0xusObIS+qc+FbpyFFeWa5g0LjtEd/9LPsJ1S04/TVMI3gqBg==}
+  '@aws-sdk/middleware-endpoint-discovery@3.972.42':
+    resolution: {integrity: sha512-BuHaDADKIkV7jhm3DbqG0G7DQFbPM9OaYXBOl8d3hQ8edA/R7TZpdvRA7fvlPx9LLpBF95+NAnig+wK1AKGBig==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/nested-clients@3.998.8':
-    resolution: {integrity: sha512-mm5NRqdrkctAsvqXEBxcNXTTR8MtsW59N/7ieLUf1a5S0vcV774a9pUB+iTmwVXRKy01p25ftIN3lLXlrdsPnA==}
+  '@aws-sdk/nested-clients@3.998.9':
+    resolution: {integrity: sha512-4v/qTZWU4N/mMw5Sdx9RohCfnZ2nionj1CEMF79uT9pdwnXcMt8aBVBDZevgByT6/F+XvceFFEzmz3fU+u4wtg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/signature-v4-multi-region@3.996.53':
     resolution: {integrity: sha512-Qsy2NibCVCoacZk3thQzWJ9OIsec64cCRhH+6vO/ugqty71Km/w+vnqX4dcJzj6ExaTmE4C1t6qei8Xg6I0W7w==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/token-providers@3.1190.0':
-    resolution: {integrity: sha512-VHfAi/HwisLo2H1yw5Erp9PR6agYoBXkyQW7qNxCdvtutuOCx6kHP5ZDBkBVam8ewlCwgHUE2fFod6wtfqjdBw==}
+  '@aws-sdk/token-providers@3.1192.0':
+    resolution: {integrity: sha512-kl5a3i30s8AbbEhYX/zh+fjnKiHhalCXGiT1/vbJlc/skHP3vOk/miubAFiJC09ce0MldVFY6L9OoRrDnG1Q9g==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/types@3.975.2':
     resolution: {integrity: sha512-i5x3rnVFwM3ILVRDwCYDEFME/ij1peaqXyS0QiQprTMlUSkjIDp/YQ54KvUkKSjowovJstHVkqafog25RzfTTg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/util-dynamodb@3.996.10':
-    resolution: {integrity: sha512-HJu5UhSbMVks3zhTbFLuzazLeBMQmNV/8qqxPGXl9eeUaMwDlCU4vjCbOIkIL780AwGfqDKms7pcf1m25zy1ew==}
+  '@aws-sdk/util-dynamodb@3.996.11':
+    resolution: {integrity: sha512-VB53zV+cuIKlEy4TzblfznJg/QD1VvD9jzkPMR8GH7MitES7XXJr9G7e2pMPcrA0tM9pdLm9nEkRGwxLjK+Erw==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
-      '@aws-sdk/client-dynamodb': ^3.1186.0
+      '@aws-sdk/client-dynamodb': ^3.1192.0
 
   '@aws-sdk/xml-builder@3.972.45':
     resolution: {integrity: sha512-sUQoJdm6x7UTNYZmHFG+gBiV7A66T+e4Olc1FupTmigT0wbARd/nmLZk0/KkC4qi9YXHE6RaALGiSZf0iETinQ==}
@@ -1601,8 +1601,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@smithy/core@3.43.1':
-    resolution: {integrity: sha512-+nMffLRXiUz+LBS4GpzNJs77RsxPdrLIy7YP02+egIDg7Xjqxi8DcVmkeINg58Ew0yvD5VFdLuX3vx0R6IE8UA==}
+  '@smithy/core@3.43.2':
+    resolution: {integrity: sha512-8BxdzKkMzm8IoR9eraNjVh/jBM6HN+hPR/GU5vDcn9CE+FdO3AMuyH5VRcpLF1RmYfVoCe2DAX52oGJybex6yA==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/credential-provider-imds@4.6.0':
@@ -1889,24 +1889,27 @@ packages:
   '@vitest/spy@5.1.2':
     resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
 
-  '@volar/kit@2.4.33':
-    resolution: {integrity: sha512-EN05iepWNNjOiLNh5S0qLowYFKLlKGcWaV3VgVW0+IcpvOcXWtwU23WHVckO2gsjAkDOF04Ld/hSuCiQ5knd1Q==}
+  '@volar/kit@2.4.34':
+    resolution: {integrity: sha512-57bbWIy2mAyuf2A60pRTbO8AItQ52xZJDmN0kNcBkteRyL0T+hCgdt1lETa+k5ja5+jr/K+KI/EaikDw83Bbuw==}
     peerDependencies:
       typescript: <7
 
   '@volar/language-core@2.4.33':
     resolution: {integrity: sha512-L9ca3VBXO/2kmch+W9DZScEPbtRgHMG1bI+ok9an6bRrV3faaLZMO6pv+H65VHkO2DGWXeRMu+06kl6TYrm7DA==}
 
-  '@volar/language-server@2.4.33':
-    resolution: {integrity: sha512-36E1T3mi8BfTnUu/tZqz+cPzaqWKaeZ9miMJwgf3i8aBNGB+iY70AFrMLgJx0mddDHx1uW0429TYkeB/04Mw0w==}
+  '@volar/language-core@2.4.34':
+    resolution: {integrity: sha512-Em1hlNRBcOVei+aVKP0YA6XFDxdLItzhfPnGsGKVSqH1ReGzWxhRYbSHkwyFY9fXwU5YVGquVxclkaRnG+Z5Uw==}
+
+  '@volar/language-server@2.4.34':
+    resolution: {integrity: sha512-/ELeo3N843nZdy+wW4vcrwuWgss7+AiMmiurw+eY1L+7zlclgLcRzY3YVifa3dgbIQ31IlfTYo3bkWkNOyQzuw==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  '@volar/language-service@2.4.33':
-    resolution: {integrity: sha512-efPlcF4VtcrPtj7XhhnNSF0eXfdowo2Kw/vLMD9Hn71dQzaWi/hNsLQ9vChZyMV7dK74jnL2jU9vtD/vkDslBw==}
+  '@volar/language-service@2.4.34':
+    resolution: {integrity: sha512-Stgf8/XK1LAlb8L/3F3PiSjPGMQDPhazAPK2Wf76NzsKqJYTLd95zLs4c/T22gRgtKEQTe6xCS+FBldMOMaDhw==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -1916,8 +1919,11 @@ packages:
   '@volar/source-map@2.4.33':
     resolution: {integrity: sha512-wyixlrG2LrwZ3SdQSMn5MZV4++j5BjD7Q0gxaHW1I3XBjXfMN5Dvs7vQvaJJu5n6+xFi0ruGyZK5sprlcYzCsw==}
 
-  '@volar/typescript@2.4.33':
-    resolution: {integrity: sha512-SIcmP2yg3JHT5E+D1CfXVbC1yZM0l+Hg+KJKPg11Otlh8rjVwZbB3jqCY38l9hA/HacFkdt/6txLGfnewC+dNw==}
+  '@volar/source-map@2.4.34':
+    resolution: {integrity: sha512-UA2cdY/GcxSBxSHNKKKRRTxnMbjuLUdn0L5PIYEptWX+kJasHxxirnZa61UMuKINH4dWMP7JbdvrBaHehO0ZRw==}
+
+  '@volar/typescript@2.4.34':
+    resolution: {integrity: sha512-Hl+iIEZERRbDT0ijHujUj8Q0D8puGTFACD7zNvcRkMGtLB/Qdm7I9gCUEUsjbQmu8lskHAV20ok9LpLV0Qt9vQ==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -2360,8 +2366,8 @@ packages:
     resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
-  magic-string@1.5.0:
-    resolution: {integrity: sha512-BwC5l3uC6a3G0/UsDKnicfm5ZMaXbvHxwxqMuAlJ4mhdEMgkYA/+1MhKTXEbhFYfbXfiaBUHHnf0Ye0r7mTXaw==}
+  magic-string@1.5.1:
+    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
 
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
@@ -3277,19 +3283,19 @@ snapshots:
     dependencies:
       '@astrojs/astro2tsx': 0.1.6
       '@astrojs/yaml2ts': 0.2.4
-      '@volar/kit': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/kit': 2.4.34(@typescript/typescript6@6.0.2)
       '@volar/language-core': 2.4.33
-      '@volar/language-server': 2.4.33(@typescript/typescript6@6.0.2)
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-server': 2.4.34(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
       muggle-string: 1.0.6
       tinyglobby: 0.2.17
-      volar-service-css: 0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))
-      volar-service-emmet: 0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))
-      volar-service-html: 0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))
-      volar-service-prettier: 0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))(prettier@3.10.3)
-      volar-service-typescript: 0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))
-      volar-service-typescript-twoslash-queries: 0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))
-      volar-service-yaml: 0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))
+      volar-service-css: 0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))
+      volar-service-emmet: 0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))
+      volar-service-prettier: 0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))(prettier@3.10.3)
+      volar-service-typescript: 0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))
+      volar-service-typescript-twoslash-queries: 0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))
+      volar-service-yaml: 0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))
       vscode-html-languageservice: 5.6.2
       vscode-uri: 3.2.0
     optionalDependencies:
@@ -3327,7 +3333,7 @@ snapshots:
       '@astrojs/runtime': 0.1.4
       common-ancestor-path: 2.0.0
       devalue: 6.0.4
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       rolldown: 1.4.0
       smol-toml: 1.9.1
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
@@ -3345,141 +3351,141 @@ snapshots:
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-sdk/client-cognito-identity-provider@3.1191.0':
+  '@aws-sdk/client-cognito-identity-provider@3.1192.0':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/credential-provider-node': 3.973.0
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/credential-provider-node': 3.973.1
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-dynamodb@3.1191.0':
+  '@aws-sdk/client-dynamodb@3.1192.0':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/credential-provider-node': 3.973.0
-      '@aws-sdk/dynamodb-codec': 3.973.65
-      '@aws-sdk/middleware-endpoint-discovery': 3.972.41
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/credential-provider-node': 3.973.1
+      '@aws-sdk/dynamodb-codec': 3.973.66
+      '@aws-sdk/middleware-endpoint-discovery': 3.972.42
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-ssm@3.1191.0':
+  '@aws-sdk/client-ssm@3.1192.0':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/credential-provider-node': 3.973.0
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/credential-provider-node': 3.973.1
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/core@3.982.0':
+  '@aws-sdk/core@3.982.1':
     dependencies:
       '@aws-sdk/types': 3.975.2
       '@aws-sdk/xml-builder': 3.972.45
       '@aws/lambda-invoke-store': 0.3.0
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/signature-v4': 5.7.6
       '@smithy/types': 4.21.0
       bowser: 2.15.1
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-env@3.972.89':
+  '@aws-sdk/credential-provider-env@3.972.90':
     dependencies:
-      '@aws-sdk/core': 3.982.0
+      '@aws-sdk/core': 3.982.1
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-http@3.973.0':
+  '@aws-sdk/credential-provider-http@3.973.1':
     dependencies:
-      '@aws-sdk/core': 3.982.0
+      '@aws-sdk/core': 3.982.1
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-ini@3.974.0':
+  '@aws-sdk/credential-provider-ini@3.974.1':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/credential-provider-env': 3.972.89
-      '@aws-sdk/credential-provider-http': 3.973.0
-      '@aws-sdk/credential-provider-login': 3.973.0
-      '@aws-sdk/credential-provider-process': 3.972.89
-      '@aws-sdk/credential-provider-sso': 3.974.0
-      '@aws-sdk/credential-provider-web-identity': 3.973.0
-      '@aws-sdk/nested-clients': 3.998.8
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/credential-provider-env': 3.972.90
+      '@aws-sdk/credential-provider-http': 3.973.1
+      '@aws-sdk/credential-provider-login': 3.973.1
+      '@aws-sdk/credential-provider-process': 3.972.90
+      '@aws-sdk/credential-provider-sso': 3.974.1
+      '@aws-sdk/credential-provider-web-identity': 3.973.1
+      '@aws-sdk/nested-clients': 3.998.9
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/credential-provider-imds': 4.6.0
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-login@3.973.0':
+  '@aws-sdk/credential-provider-login@3.973.1':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/nested-clients': 3.998.8
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/nested-clients': 3.998.9
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-node@3.973.0':
+  '@aws-sdk/credential-provider-node@3.973.1':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/credential-provider-env': 3.972.89
-      '@aws-sdk/credential-provider-http': 3.973.0
-      '@aws-sdk/credential-provider-ini': 3.974.0
-      '@aws-sdk/credential-provider-process': 3.972.89
-      '@aws-sdk/credential-provider-sso': 3.974.0
-      '@aws-sdk/credential-provider-web-identity': 3.973.0
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/credential-provider-env': 3.972.90
+      '@aws-sdk/credential-provider-http': 3.973.1
+      '@aws-sdk/credential-provider-ini': 3.974.1
+      '@aws-sdk/credential-provider-process': 3.972.90
+      '@aws-sdk/credential-provider-sso': 3.974.1
+      '@aws-sdk/credential-provider-web-identity': 3.973.1
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/credential-provider-imds': 4.6.0
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-process@3.972.89':
+  '@aws-sdk/credential-provider-process@3.972.90':
     dependencies:
-      '@aws-sdk/core': 3.982.0
+      '@aws-sdk/core': 3.982.1
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-sso@3.974.0':
+  '@aws-sdk/credential-provider-sso@3.974.1':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/nested-clients': 3.998.8
-      '@aws-sdk/token-providers': 3.1190.0
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/nested-clients': 3.998.9
+      '@aws-sdk/token-providers': 3.1192.0
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-web-identity@3.973.0':
+  '@aws-sdk/credential-provider-web-identity@3.973.1':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/nested-clients': 3.998.8
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/nested-clients': 3.998.9
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/dynamodb-codec@3.973.65':
+  '@aws-sdk/dynamodb-codec@3.973.66':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@smithy/core': 3.43.1
+      '@aws-sdk/core': 3.982.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
@@ -3488,29 +3494,29 @@ snapshots:
       mnemonist: 0.38.3
       tslib: 2.9.1
 
-  '@aws-sdk/lib-dynamodb@3.1191.0(@aws-sdk/client-dynamodb@3.1191.0)':
+  '@aws-sdk/lib-dynamodb@3.1192.0(@aws-sdk/client-dynamodb@3.1192.0)':
     dependencies:
-      '@aws-sdk/client-dynamodb': 3.1191.0
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/util-dynamodb': 3.996.10(@aws-sdk/client-dynamodb@3.1191.0)
-      '@smithy/core': 3.43.1
+      '@aws-sdk/client-dynamodb': 3.1192.0
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/util-dynamodb': 3.996.11(@aws-sdk/client-dynamodb@3.1192.0)
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/middleware-endpoint-discovery@3.972.41':
+  '@aws-sdk/middleware-endpoint-discovery@3.972.42':
     dependencies:
       '@aws-sdk/endpoint-cache': 3.972.11
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/nested-clients@3.998.8':
+  '@aws-sdk/nested-clients@3.998.9':
     dependencies:
-      '@aws-sdk/core': 3.982.0
+      '@aws-sdk/core': 3.982.1
       '@aws-sdk/signature-v4-multi-region': 3.996.53
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
@@ -3523,12 +3529,12 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/token-providers@3.1190.0':
+  '@aws-sdk/token-providers@3.1192.0':
     dependencies:
-      '@aws-sdk/core': 3.982.0
-      '@aws-sdk/nested-clients': 3.998.8
+      '@aws-sdk/core': 3.982.1
+      '@aws-sdk/nested-clients': 3.998.9
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
@@ -3537,9 +3543,9 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/util-dynamodb@3.996.10(@aws-sdk/client-dynamodb@3.1191.0)':
+  '@aws-sdk/util-dynamodb@3.996.11(@aws-sdk/client-dynamodb@3.1192.0)':
     dependencies:
-      '@aws-sdk/client-dynamodb': 3.1191.0
+      '@aws-sdk/client-dynamodb': 3.1192.0
       tslib: 2.9.1
 
   '@aws-sdk/xml-builder@3.972.45':
@@ -4204,32 +4210,32 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@smithy/core@3.43.1':
+  '@smithy/core@3.43.2':
     dependencies:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/credential-provider-imds@4.6.0':
     dependencies:
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/fetch-http-handler@5.8.1':
     dependencies:
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/node-http-handler@4.14.2':
     dependencies:
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/signature-v4@5.7.6':
     dependencies:
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
@@ -4403,16 +4409,16 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.0
+      magic-string: 1.5.1
     optionalDependencies:
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
 
   '@vitest/spy@5.1.2': {}
 
-  '@volar/kit@2.4.33(@typescript/typescript6@6.0.2)':
+  '@volar/kit@2.4.34(@typescript/typescript6@6.0.2)':
     dependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
-      '@volar/typescript': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
+      '@volar/typescript': 2.4.34(@typescript/typescript6@6.0.2)
       typesafe-path: 0.2.2
       typescript: '@typescript/typescript6@6.0.2'
       vscode-languageserver-textdocument: 1.0.16
@@ -4422,11 +4428,15 @@ snapshots:
     dependencies:
       '@volar/source-map': 2.4.33
 
-  '@volar/language-server@2.4.33(@typescript/typescript6@6.0.2)':
+  '@volar/language-core@2.4.34':
     dependencies:
-      '@volar/language-core': 2.4.33
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
-      '@volar/typescript': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/source-map': 2.4.34
+
+  '@volar/language-server@2.4.34(@typescript/typescript6@6.0.2)':
+    dependencies:
+      '@volar/language-core': 2.4.34
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
+      '@volar/typescript': 2.4.34(@typescript/typescript6@6.0.2)
       path-browserify: 1.0.1
       request-light: 0.7.0
       vscode-languageserver: 9.0.1
@@ -4436,9 +4446,9 @@ snapshots:
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
-  '@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)':
+  '@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)':
     dependencies:
-      '@volar/language-core': 2.4.33
+      '@volar/language-core': 2.4.34
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
@@ -4447,10 +4457,12 @@ snapshots:
 
   '@volar/source-map@2.4.33': {}
 
-  '@volar/typescript@2.4.33(@typescript/typescript6@6.0.2)':
+  '@volar/source-map@2.4.34': {}
+
+  '@volar/typescript@2.4.34(@typescript/typescript6@6.0.2)':
     dependencies:
-      '@volar/language-core': 2.4.33
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-core': 2.4.34
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
     optionalDependencies:
@@ -4525,7 +4537,7 @@ snapshots:
       html-escaper: 3.0.3
       http-cache-semantics: 4.3.0
       jsonc-parser: 3.3.1
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       magicast: 0.5.5
       mri: 1.2.0
       mrmime: 2.0.1
@@ -4909,7 +4921,7 @@ snapshots:
 
   lru-cache@11.6.0: {}
 
-  magic-string@1.5.0:
+  magic-string@1.5.1:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -5439,7 +5451,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
@@ -5453,46 +5465,46 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  volar-service-css@0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)):
+  volar-service-css@0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)):
     dependencies:
       vscode-css-languageservice: 6.3.10
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
 
-  volar-service-emmet@0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)):
+  volar-service-emmet@0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)):
     dependencies:
       '@emmetio/css-parser': 0.4.1
       '@emmetio/html-matcher': 1.3.0
       '@vscode/emmet-helper': 2.11.0
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
 
-  volar-service-html@0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)):
+  volar-service-html@0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)):
     dependencies:
       vscode-html-languageservice: 5.6.2
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
 
-  volar-service-prettier@0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2))(prettier@3.10.3):
+  volar-service-prettier@0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2))(prettier@3.10.3):
     dependencies:
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
       prettier: 3.10.3
 
-  volar-service-typescript-twoslash-queries@0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)):
+  volar-service-typescript-twoslash-queries@0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)):
     dependencies:
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
       typescript: '@typescript/typescript6@6.0.2'
 
-  volar-service-typescript@0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)):
+  volar-service-typescript@0.0.71(@typescript/typescript6@6.0.2)(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)):
     dependencies:
       path-browserify: 1.0.1
       semver: 7.8.6
@@ -5501,15 +5513,15 @@ snapshots:
       vscode-nls: 5.2.0
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
       typescript: '@typescript/typescript6@6.0.2'
 
-  volar-service-yaml@0.0.71(@volar/language-service@2.4.33(@typescript/typescript6@6.0.2)):
+  volar-service-yaml@0.0.71(@volar/language-service@2.4.34(@typescript/typescript6@6.0.2)):
     dependencies:
       vscode-uri: 3.2.0
       yaml-language-server: 1.23.0
     optionalDependencies:
-      '@volar/language-service': 2.4.33(@typescript/typescript6@6.0.2)
+      '@volar/language-service': 2.4.34(@typescript/typescript6@6.0.2)
 
   vscode-css-languageservice@6.3.10:
     dependencies:
