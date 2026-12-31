@@ -15,10 +15,10 @@
     "constructs": "^10.8.1"
   },
   "devDependencies": {
-    "@aws-sdk/client-cognito-identity-provider": "^3.1196.0",
-    "@aws-sdk/client-dynamodb": "^3.1196.0",
-    "@aws-sdk/client-ssm": "^3.1196.0",
-    "@aws-sdk/lib-dynamodb": "^3.1196.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1197.0",
+    "@aws-sdk/client-dynamodb": "^3.1197.0",
+    "@aws-sdk/client-ssm": "^3.1197.0",
+    "@aws-sdk/lib-dynamodb": "^3.1197.0",
     "@swc/core": "^1.16.32",
     "@types/node": "^26.6.12",
     "aws-cdk": "2.1152.0",
@@ -28,7 +28,7 @@
     "oxlint-plugin-awscdk": "^1.0.6",
     "tsx": "^4.23.16",
     "typescript": "~7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
