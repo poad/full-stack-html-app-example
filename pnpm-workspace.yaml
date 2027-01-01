@@ -18,6 +18,7 @@ overrides:
   astro@>=5.14.3 <=7.4.6: ^7.4.7
   chokidar: '>=5'
   css-what@>=2.0.0 <8.1.0: ^8.1.0
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
   semver: '>=7'
 
 trustPolicy: no-downgrade
